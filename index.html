@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>2025 매출 특성 분석 및 성장 전략 보고서</title>
+<style>
+@page{size:A4;margin:20mm 18mm}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Malgun Gothic','맑은 고딕',sans-serif;color:#222;line-height:1.8;background:#fff;max-width:210mm;margin:0 auto;padding:20mm 18mm}
+h1{font-size:22px;text-align:center;border-bottom:3px solid #1a2a3a;padding-bottom:12px;margin-bottom:8px;color:#1a2a3a;letter-spacing:3px}
+.subtitle{text-align:center;font-size:12px;color:#666;margin-bottom:30px}
+h2{font-size:16px;color:#1a2a3a;margin:28px 0 12px;padding:6px 12px;background:#f0f4f8;border-left:4px solid #00b4d8}
+h3{font-size:14px;color:#333;margin:18px 0 8px;padding-left:8px;border-left:3px solid #ff9800}
+p{font-size:12px;margin:6px 0;text-indent:1em}
+.bold{font-weight:700}
+.highlight{background:#fff3e0;padding:2px 4px;border-radius:3px}
+.blue{color:#0077b6}.red{color:#d32f2f}.green{color:#2e7d32}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:11px}
+th{background:#1a2a3a;color:#fff;padding:6px 8px;text-align:center;font-size:10px}
+td{padding:5px 8px;border-bottom:1px solid #e0e0e0;text-align:center}
+.r{text-align:right}.l{text-align:left}
+tr:nth-child(even){background:#f9f9f9}
+.grade-a{color:#d32f2f;font-weight:700}
+.grade-b{color:#ef6c00;font-weight:700}
+.grade-c{color:#388e3c;font-weight:700}
+.box{border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:12px 0;background:#f8fafc}
+.box-title{font-size:13px;font-weight:700;color:#0077b6;margin-bottom:6px}
+.insight{background:#e3f2fd;border-left:4px solid #1976d2;padding:10px 14px;margin:10px 0;border-radius:0 6px 6px 0;font-size:12px}
+.warning{background:#fff3e0;border-left:4px solid #ff9800}
+.action{background:#e8f5e9;border-left:4px solid #4caf50}
+.strategy-box{border:2px solid #1a2a3a;border-radius:10px;padding:16px 20px;margin:16px 0}
+.strategy-box h3{border-left:4px solid #1a2a3a;color:#1a2a3a}
+ol,ul{margin:6px 0 6px 24px;font-size:12px}
+li{margin:4px 0}
+.footer{margin-top:40px;padding-top:12px;border-top:2px solid #1a2a3a;text-align:center;font-size:10px;color:#888}
+.page-break{page-break-before:always}
+.kpi-row{display:flex;gap:12px;margin:10px 0}
+.kpi{flex:1;border:1px solid #ddd;border-radius:8px;padding:10px 12px;text-align:center}
+.kpi .val{font-size:20px;font-weight:700}
+.kpi .lab{font-size:9px;color:#888;text-transform:uppercase;letter-spacing:1px}
+</style>
+</head>
+<body>
+
+<h1>2025년 매출 특성 분석 및 성장 전략</h1>
+<div class="subtitle">작성일: 2026년 4월 17일 | 분석기간: 2025.01 ~ 2025.12 | CONFIDENTIAL</div>
+
+<!-- ============ EXECUTIVE SUMMARY ============ -->
+<h2>Executive Summary</h2>
+
+<div class="kpi-row">
+  <div class="kpi"><div class="lab">연간 매출</div><div class="val blue">72,647,090원</div></div>
+  <div class="kpi"><div class="lab">연간 수량</div><div class="val">30,441개</div></div>
+  <div class="kpi"><div class="lab">SKU</div><div class="val">18개</div></div>
+  <div class="kpi"><div class="lab">영업일</div><div class="val">268일</div></div>
+  <div class="kpi"><div class="lab">일평균</div><div class="val green">271,038원</div></div>
+</div>
+
+<div class="insight">
+<b>핵심 발견:</b> 매출 최고일(1,184,880원)과 최저일(9,000원) 간 <b class="red">132배 격차</b>가 존재합니다.
+이 격차의 원인은 ①SKU 다양성, ②요일 효과, ③계절성, ④핵심 SKU 의존도에 있으며,
+구조적 개선을 통해 <b class="blue">연간 15~20% 매출 성장</b>이 가능합니다.
+</div>
+
+<!-- ============ 1. 매출 변동 분석 ============ -->
+<h2>1. 매출 변동 원인 분석</h2>
+
+<h3>1-1. 매출 최고일 vs 최저일 비교</h3>
+
+<table>
+<tr><th colspan="6" style="background:#2e7d32">매출 TOP 5일</th></tr>
+<tr><th>날짜</th><th>요일</th><th>매출</th><th>수량</th><th>SKU수</th><th>주문건</th></tr>
+<tr><td>2025-03-26</td><td>수</td><td class="r bold">1,184,880</td><td class="r">448</td><td>8</td><td>17</td></tr>
+<tr><td>2025-12-26</td><td>금</td><td class="r bold">892,530</td><td class="r">329</td><td>14</td><td>21</td></tr>
+<tr><td>2025-02-28</td><td>금</td><td class="r bold">807,260</td><td class="r">262</td><td>8</td><td>10</td></tr>
+<tr><td>2025-12-28</td><td>일</td><td class="r bold">763,290</td><td class="r">296</td><td>12</td><td>14</td></tr>
+<tr><td>2025-03-06</td><td>목</td><td class="r bold">740,500</td><td class="r">334</td><td>9</td><td>14</td></tr>
+</table>
+
+<table>
+<tr><th colspan="6" style="background:#c62828">매출 BOTTOM 5일</th></tr>
+<tr><th>날짜</th><th>요일</th><th>매출</th><th>수량</th><th>SKU수</th><th>주문건</th></tr>
+<tr><td>2025-09-16</td><td>화</td><td class="r red">9,000</td><td class="r">5</td><td>1</td><td>1</td></tr>
+<tr><td>2025-12-19</td><td>금</td><td class="r red">14,500</td><td class="r">5</td><td>1</td><td>1</td></tr>
+<tr><td>2025-09-21</td><td>일</td><td class="r red">18,000</td><td class="r">15</td><td>1</td><td>1</td></tr>
+<tr><td>2025-09-24</td><td>수</td><td class="r red">19,200</td><td class="r">6</td><td>1</td><td>1</td></tr>
+<tr><td>2025-02-08</td><td>토</td><td class="r red">21,000</td><td class="r">10</td><td>1</td><td>2</td></tr>
+</table>
+
+<div class="insight">
+<b>분석:</b> 매출 상위일은 평균 <b>SKU 8~14개, 주문 10~21건</b>이 발생한 반면,
+하위일은 <b>SKU 1개, 주문 1건</b>에 불과합니다.
+<b class="red">매출 부진의 핵심 원인은 SKU 다양성 부족과 주문 건수 저조</b>입니다.
+</div>
+
+<!-- 1-2 SKU 다양성 -->
+<h3>1-2. SKU 다양성과 매출의 상관관계</h3>
+
+<table>
+<tr><th>일일 판매 SKU 수</th><th>평균 매출</th><th>해당 일수</th><th>비고</th></tr>
+<tr><td>1개</td><td class="r red">73,719원</td><td>31일</td><td>평균의 27%</td></tr>
+<tr><td>2개</td><td class="r">140,455원</td><td>42일</td><td>평균의 52%</td></tr>
+<tr><td>3개</td><td class="r">197,486원</td><td>53일</td><td>평균의 73%</td></tr>
+<tr><td>4개</td><td class="r">249,705원</td><td>41일</td><td>평균 수준</td></tr>
+<tr><td>5~6개</td><td class="r green">324,838~386,327원</td><td>55일</td><td>평균의 120~143%</td></tr>
+<tr><td>7~8개</td><td class="r green bold">450,620~562,061원</td><td>36일</td><td>평균의 166~207%</td></tr>
+<tr><td>9개 이상</td><td class="r green bold">607,545~892,530원</td><td>10일</td><td>평균의 224~329%</td></tr>
+</table>
+
+<div class="insight">
+<b>핵심 인사이트:</b> SKU 1개 판매일 대비 8개 판매일의 평균 매출은 <b class="blue">7.6배</b>입니다.
+<b>일일 판매 SKU를 4개 이상으로 유지</b>하면 매출이 안정적으로 평균 이상을 달성합니다.
+</div>
+
+<!-- 1-3 요일별 -->
+<h3>1-3. 요일별 매출 패턴</h3>
+
+<table>
+<tr><th>요일</th><th>평균 매출</th><th>평균 수량</th><th>영업일수</th><th>평균 대비</th></tr>
+<tr><td class="bold">월요일</td><td class="r green bold">313,677원</td><td class="r">129.1</td><td>42</td><td class="green">+16%</td></tr>
+<tr><td>화요일</td><td class="r red">199,228원</td><td class="r">88.6</td><td>41</td><td class="red">-27%</td></tr>
+<tr><td>수요일</td><td class="r">263,449원</td><td class="r">114.4</td><td>42</td><td>-3%</td></tr>
+<tr><td class="bold">목요일</td><td class="r green bold">297,198원</td><td class="r">124.0</td><td>35</td><td class="green">+10%</td></tr>
+<tr><td>금요일</td><td class="r">284,706원</td><td class="r">113.3</td><td>33</td><td class="green">+5%</td></tr>
+<tr><td>토요일</td><td class="r">246,760원</td><td class="r">102.1</td><td>38</td><td>-9%</td></tr>
+<tr><td class="bold">일요일</td><td class="r green bold">298,817원</td><td class="r">125.0</td><td>37</td><td class="green">+10%</td></tr>
+</table>
+
+<div class="insight warning">
+<b>주의:</b> <b class="red">화요일 매출이 월요일 대비 36% 하락</b>하는 뚜렷한 패턴이 있습니다.
+화요일 집중 프로모션 또는 신상품 출시일로 활용하는 전략이 필요합니다.
+</div>
+
+<!-- 1-4 월별/분기별 -->
+<h3>1-4. 월별 매출 추이 및 계절성</h3>
+
+<table>
+<tr><th>월</th><th>영업일</th><th>총매출</th><th>일평균 매출</th><th>전월 대비</th><th>비고</th></tr>
+<tr><td>1월</td><td>30</td><td class="r">7,382,100</td><td class="r">246,070</td><td>-</td><td>연초</td></tr>
+<tr><td class="green bold">2월</td><td>27</td><td class="r green bold">9,008,020</td><td class="r green bold">333,630</td><td class="green">+22.0%</td><td>성수기 진입</td></tr>
+<tr><td class="green bold">3월</td><td>31</td><td class="r green bold">10,115,280</td><td class="r green bold">326,299</td><td class="green">+12.3%</td><td>★ 연중 최고</td></tr>
+<tr><td>4월</td><td>25</td><td class="r">6,314,960</td><td class="r">252,598</td><td class="red">-37.6%</td><td>급격한 하락</td></tr>
+<tr><td>5월</td><td>20</td><td class="r">5,262,480</td><td class="r">263,124</td><td class="red">-16.7%</td><td></td></tr>
+<tr><td>6월</td><td>20</td><td class="r">5,185,060</td><td class="r">259,253</td><td>-1.5%</td><td>정체</td></tr>
+<tr><td>7월</td><td>20</td><td class="r">4,747,790</td><td class="r">237,389</td><td class="red">-8.4%</td><td>비수기</td></tr>
+<tr><td class="red bold">8월</td><td>12</td><td class="r red">2,963,750</td><td class="r">246,979</td><td class="red">-37.6%</td><td>★ 연중 최저 (휴가)</td></tr>
+<tr><td>9월</td><td>23</td><td class="r">4,940,620</td><td class="r red">214,809</td><td class="green">+66.7%</td><td>일평균 최저</td></tr>
+<tr><td>10월</td><td>17</td><td class="r">5,632,880</td><td class="r green">331,345</td><td class="green">+14.0%</td><td>회복</td></tr>
+<tr><td class="red bold">11월</td><td>21</td><td class="r red">3,380,820</td><td class="r red">160,991</td><td class="red">-40.0%</td><td>급락</td></tr>
+<tr><td class="green bold">12월</td><td>22</td><td class="r green bold">7,704,330</td><td class="r green bold">350,196</td><td class="green">+127.9%</td><td>연말 특수</td></tr>
+</table>
+
+<table>
+<tr><th>분기</th><th>매출</th><th>수량</th><th>영업일</th><th>일평균 매출</th><th>비중</th></tr>
+<tr><td class="green bold">Q1 (1~3월)</td><td class="r green bold">26,505,400</td><td class="r">11,533</td><td>88</td><td class="r">301,197</td><td class="r bold">36.5%</td></tr>
+<tr><td>Q2 (4~6월)</td><td class="r">16,762,500</td><td class="r">6,973</td><td>65</td><td class="r">257,884</td><td class="r">23.1%</td></tr>
+<tr><td class="red bold">Q3 (7~9월)</td><td class="r red">12,652,160</td><td class="r">5,158</td><td>55</td><td class="r red">230,039</td><td class="r">17.4%</td></tr>
+<tr><td>Q4 (10~12월)</td><td class="r">16,718,030</td><td class="r">6,777</td><td>60</td><td class="r">278,633</td><td class="r">23.0%</td></tr>
+</table>
+
+<div class="insight">
+<b>계절 패턴:</b> Q1(36.5%)에 연간 매출의 1/3 이상이 집중되며, Q3(17.4%)는 연중 최저입니다.
+<b>3월이 연중 최고 성과</b>를 기록하고, <b>4월부터 급격한 하락(37.6%↓)</b>이 시작됩니다.
+11월 급락(-40%) 후 12월 반등(+128%)은 <b>연말 특수</b>에 의한 것입니다.
+</div>
+
+<!-- ============ 2. SKU 분석 ============ -->
+<div class="page-break"></div>
+<h2>2. SKU 구조 분석</h2>
+
+<h3>2-1. ABC 등급 분류 (파레토 분석)</h3>
+
+<table>
+<tr><th>등급</th><th>코드</th><th>품목명</th><th>총매출</th><th>비중</th><th>누적</th><th>판매일</th><th>일평균</th></tr>
+<tr><td class="grade-a">A</td><td>SD-04</td><td class="l">프리미엄 숄더</td><td class="r bold">12,819,200</td><td class="r">17.6%</td><td class="r">17.6%</td><td>84</td><td class="r">47.7</td></tr>
+<tr><td class="grade-a">A</td><td>SD-03</td><td class="l">클래식 숄더</td><td class="r">6,814,500</td><td class="r">9.4%</td><td class="r">27.0%</td><td>71</td><td class="r">29.1</td></tr>
+<tr><td class="grade-a">A</td><td>TT-06</td><td class="l">클래식 토트</td><td class="r">6,514,280</td><td class="r">9.0%</td><td class="r">36.0%</td><td>77</td><td class="r">28.4</td></tr>
+<tr><td class="grade-a">A</td><td>CB-03</td><td class="l">체인 크로스바디</td><td class="r">5,170,700</td><td class="r">7.1%</td><td class="r">43.1%</td><td>58</td><td class="r">30.7</td></tr>
+<tr><td class="grade-a">A</td><td>CR-01</td><td class="l">미니어 클러치</td><td class="r">4,658,400</td><td class="r">6.4%</td><td class="r">49.5%</td><td>103</td><td class="r">37.7</td></tr>
+<tr><td class="grade-a">A</td><td>SD-02</td><td class="l">패치워크 숄더</td><td class="r">4,611,600</td><td class="r">6.3%</td><td class="r">55.9%</td><td>70</td><td class="r">31.4</td></tr>
+<tr><td class="grade-a">A</td><td>TT-05</td><td class="l">해밀턴 토트</td><td class="r">4,593,690</td><td class="r">6.3%</td><td class="r">62.2%</td><td>33</td><td class="r">36.0</td></tr>
+<tr><td class="grade-a">A</td><td>TT-07</td><td class="l">트래블 토트</td><td class="r">4,414,520</td><td class="r">6.1%</td><td class="r">68.3%</td><td>76</td><td class="r">22.9</td></tr>
+<tr style="border-top:2px solid #ff9800"><td class="grade-b">B</td><td>CR-03</td><td class="l">트래블 클러치</td><td class="r">3,101,400</td><td class="r">4.3%</td><td class="r">72.5%</td><td>75</td><td class="r">23.0</td></tr>
+<tr><td class="grade-b">B</td><td>CB-01</td><td class="l">라지 크로스바디</td><td class="r">3,065,400</td><td class="r">4.2%</td><td class="r">76.8%</td><td>57</td><td class="r">20.7</td></tr>
+<tr><td class="grade-b">B</td><td>TT-08</td><td class="l">미니 토트</td><td class="r">2,912,700</td><td class="r">4.0%</td><td class="r">80.8%</td><td>65</td><td class="r">23.6</td></tr>
+<tr><td class="grade-b">B</td><td>TT-02</td><td class="l">스트라이프 토트</td><td class="r">2,847,600</td><td class="r">3.9%</td><td class="r">84.7%</td><td>77</td><td class="r">17.6</td></tr>
+<tr><td class="grade-b">B</td><td>CR-02</td><td class="l">타임 클러치</td><td class="r">2,725,500</td><td class="r">3.8%</td><td class="r">88.5%</td><td>76</td><td class="r">23.9</td></tr>
+<tr style="border-top:2px solid #4caf50"><td class="grade-c">C</td><td>CB-02</td><td class="l">해밀턴 크로스바디</td><td class="r">2,157,000</td><td class="r">3.0%</td><td class="r">91.4%</td><td>34</td><td class="r">21.1</td></tr>
+<tr><td class="grade-c">C</td><td>SD-01</td><td class="l">플랩 숄더</td><td class="r">2,143,200</td><td class="r">3.0%</td><td class="r">94.4%</td><td>29</td><td class="r">38.9</td></tr>
+<tr><td class="grade-c">C</td><td>TT-04</td><td class="l">미디엄 토트</td><td class="r">1,464,400</td><td class="r">2.0%</td><td class="r">96.4%</td><td>34</td><td class="r">15.4</td></tr>
+<tr><td class="grade-c">C</td><td>TT-03</td><td class="l">멀티 토트</td><td class="r">1,400,000</td><td class="r">1.9%</td><td class="r">98.3%</td><td>32</td><td class="r">12.5</td></tr>
+<tr><td class="grade-c">C</td><td>TT-01</td><td class="l">라지 토트</td><td class="r">1,224,000</td><td class="r">1.7%</td><td class="r">100%</td><td>56</td><td class="r">18.2</td></tr>
+</table>
+
+<div class="insight warning">
+<b>리스크:</b> A등급 8개 SKU가 매출의 <b>68.3%</b>를 차지합니다.
+특히 SD-04(프리미엄 숄더) 1개 제품이 <b>전체 매출의 17.6%</b>를 차지하여 <b class="red">과도한 단일 SKU 의존도</b>가 존재합니다.
+</div>
+
+<h3>2-2. 매출 좋은 날의 SKU 구성</h3>
+
+<div class="box">
+<div class="box-title">매출 TOP 5일에 가장 많이 팔린 SKU</div>
+<p>1위: <b>SD-04 프리미엄 숄더</b> — 1,398,400원 (437개) ← 매출 최고일의 핵심 동력</p>
+<p>2위: SD-02 패치워크 숄더 — 445,200원 (212개)</p>
+<p>3위: TT-05 해밀턴 토트 — 425,700원 (110개)</p>
+<p><b class="blue">→ 매출 좋은 날은 SD(숄더) 라인이 대량 출고되는 날</b></p>
+</div>
+
+<div class="box">
+<div class="box-title">매출 BOTTOM 5일에 팔린 SKU</div>
+<p>SKU 1개만 판매 (단일 품목 소량 출고)</p>
+<p><b class="red">→ 매출 부진일은 특정 1개 SKU만 주문이 있었던 날</b></p>
+</div>
+
+<!-- ============ 3. 종합 원인 ============ -->
+<div class="page-break"></div>
+<h2>3. 매출 변동 원인 종합</h2>
+
+<div class="strategy-box">
+<h3>매출이 좋은 날의 공통점</h3>
+<ol>
+<li><b>다양한 SKU 동시 판매</b> — 7~14개 SKU가 동시에 출고되는 날 매출 극대화</li>
+<li><b>SD(숄더) 라인 대량 주문</b> — 특히 SD-04(프리미엄 숄더)가 매출 견인</li>
+<li><b>월요일/목요일/일요일</b> — 주중 초반 + 주말 매출 강세</li>
+<li><b>월말 집중</b> — 하순(21~31일) 평균 매출이 상순보다 6.8% 높음</li>
+<li><b>Q1(1~3월)</b> — 시즌 초반 수요 집중</li>
+</ol>
+</div>
+
+<div class="strategy-box">
+<h3>매출이 부진한 날의 공통점</h3>
+<ol>
+<li><b class="red">SKU 1개만 판매</b> — 전체 부진일의 100%가 SKU 1개 판매일</li>
+<li><b class="red">화요일 매출 최저</b> — 월요일 대비 36% 하락</li>
+<li><b class="red">Q3(7~9월) 비수기</b> — 일평균 230,039원으로 Q1 대비 24% 하락</li>
+<li><b class="red">8월 영업일 급감</b> — 12일만 영업 (휴가 시즌)</li>
+<li><b class="red">11월 급락</b> — 일평균 160,991원으로 연중 최저</li>
+</ol>
+</div>
+
+<!-- ============ 4. 성장 전략 ============ -->
+<h2>4. 매출 지속 성장 전략</h2>
+
+<h3>전략 1: SKU 다양성 확보 (예상 효과: +25%)</h3>
+<div class="insight action">
+<b>목표:</b> 일일 판매 SKU를 최소 4개 이상 유지<br>
+<b>근거:</b> SKU 1개 판매일(73,719원) → 4개 이상(249,705원) = <b>3.4배 매출 증가</b>
+</div>
+<ul>
+<li><b>번들 세트 상품 구성:</b> 토트+클러치, 숄더+크로스바디 세트 판매로 동시 출고 SKU 증가</li>
+<li><b>C등급 SKU 활성화:</b> TT-01, TT-03, TT-04 등 판매일 30일 미만 SKU에 프로모션 집중</li>
+<li><b>최소 주문 수량 인센티브:</b> 3개 이상 SKU 동시 주문 시 할인 적용</li>
+</ul>
+
+<h3>전략 2: 비수기 매출 방어 (예상 효과: +15%)</h3>
+<div class="insight action">
+<b>목표:</b> Q3(7~9월) 일평균을 230,039원 → 270,000원으로 개선
+</div>
+<ul>
+<li><b>여름 시즌 한정 상품:</b> 7~8월 전용 경량 토트/비치백 라인 출시</li>
+<li><b>8월 영업일 확대:</b> 12일 → 18일 (교대 휴가 운영)</li>
+<li><b>9월 추석 기획전:</b> 선물용 패키지 기획으로 9월 매출 부양</li>
+<li><b>11월 블랙프라이데이/사전 연말 세일:</b> 11월 급락 방어</li>
+</ul>
+
+<h3>전략 3: 화요일 매출 부양 (예상 효과: +5%)</h3>
+<div class="insight action">
+<b>목표:</b> 화요일 평균 199,228원 → 260,000원 (+30%)
+</div>
+<ul>
+<li><b>화요일 한정 특가:</b> "Tuesday Deal" — B/C등급 SKU 한정 할인</li>
+<li><b>화요일 신상품 출시:</b> 주 1회 신상품 드롭을 화요일로 고정</li>
+<li><b>화요일 무료 배송:</b> 최소 구매 금액 달성 시 배송비 면제</li>
+</ul>
+
+<h3>전략 4: 핵심 SKU 리스크 분산 (예상 효과: +10%)</h3>
+<div class="insight action">
+<b>목표:</b> SD-04 의존도 17.6% → 12% 이하로 분산
+</div>
+<ul>
+<li><b>SD-04 파생 라인 확대:</b> 프리미엄 숄더의 색상/소재 변형으로 2~3개 SKU 추가</li>
+<li><b>CR(클러치) 라인 육성:</b> 현재 매출 비중 14.5% → 20% 목표, 클러치 신상품 개발</li>
+<li><b>CB(크로스바디) 라인 강화:</b> CB-02, CB-01 판매일 확대 (34일, 57일 → 70일+)</li>
+</ul>
+
+<h3>전략 5: 월말 매출 극대화 (예상 효과: +8%)</h3>
+<div class="insight action">
+<b>근거:</b> 하순 평균 매출(280,483원)이 상순(262,601원)보다 6.8% 높음
+</div>
+<ul>
+<li><b>월말 마감 세일:</b> 매월 25~31일 재고 정리 프로모션</li>
+<li><b>월초 신상품 + 월말 세일</b> 사이클 정착으로 월 내 매출 균형 확보</li>
+</ul>
+
+<!-- ============ 5. 실행 로드맵 ============ -->
+<div class="page-break"></div>
+<h2>5. 실행 로드맵</h2>
+
+<table>
+<tr><th>시기</th><th>전략</th><th>세부 실행</th><th>KPI</th><th>예상 효과</th></tr>
+<tr><td class="bold">즉시</td><td>SKU 다양성</td><td>번들 세트 3종 출시</td><td>일일 SKU 4개+</td><td>+10%</td></tr>
+<tr><td class="bold">즉시</td><td>화요일 부양</td><td>Tuesday Deal 시작</td><td>화요일 매출 26만+</td><td>+5%</td></tr>
+<tr><td>1개월</td><td>C등급 활성화</td><td>TT-01,03,04 프로모션</td><td>판매일 50일+</td><td>+5%</td></tr>
+<tr><td>2개월</td><td>리스크 분산</td><td>SD-04 파생 2종 개발</td><td>SD-04 비중 12%↓</td><td>+10%</td></tr>
+<tr><td>Q3 시작</td><td>비수기 방어</td><td>여름 한정 라인 출시</td><td>Q3 일평균 27만+</td><td>+15%</td></tr>
+<tr><td>10월</td><td>연말 기획</td><td>11월 사전세일 + 12월 기획전</td><td>11월 매출 회복</td><td>+8%</td></tr>
+</table>
+
+<h2>6. 목표 매출 시뮬레이션</h2>
+
+<table>
+<tr><th></th><th>2025 실적</th><th>2026 목표</th><th>성장률</th></tr>
+<tr><td class="bold">연간 매출</td><td class="r">72,647,090원</td><td class="r green bold">87,176,508원</td><td class="r green bold">+20%</td></tr>
+<tr><td>Q1</td><td class="r">26,505,400</td><td class="r">29,155,940</td><td class="r">+10%</td></tr>
+<tr><td>Q2</td><td class="r">16,762,500</td><td class="r">19,277,875</td><td class="r">+15%</td></tr>
+<tr><td class="bold">Q3 (집중 개선)</td><td class="r red">12,652,160</td><td class="r green bold">16,447,808</td><td class="r green bold">+30%</td></tr>
+<tr><td>Q4</td><td class="r">16,718,030</td><td class="r">22,295,885</td><td class="r">+25%</td></tr>
+</table>
+
+<div class="insight action">
+<b>결론:</b> 5대 전략의 복합 실행을 통해 <b class="blue">2026년 연 매출 8,700만원(+20% 성장)</b>이 달성 가능하며,
+특히 비수기(Q3) 집중 개선과 SKU 다양성 확보가 가장 높은 ROI를 기대할 수 있습니다.
+</div>
+
+<div class="footer">
+본 보고서는 2025년 1월~12월 판매 데이터(1,456건, 18 SKU, 268 영업일)를 기반으로 분석되었습니다.<br>
+CONFIDENTIAL — 내부 보고용
+</div>
+
+</body>
+</html>
